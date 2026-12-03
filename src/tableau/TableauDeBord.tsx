@@ -4,6 +4,7 @@ import { etatDuStock, resumePeriode, ventesSeptJours } from '../db/statistiques'
 import { fcfa } from '../outils/format'
 import { bilansJournee, debutJournee } from '../db/cloture'
 import { bornesJournee, journeeDe } from '../db/journee'
+import SignatureBfk from '../marque/SignatureBfk'
 import { useAcces } from '../acces/acces'
 
 type Periode = 'jour' | 'semaine' | 'mois'
@@ -143,6 +144,7 @@ export default function TableauDeBord({ onVoirCatalogue }: { onVoirCatalogue: ()
         )}
         {voitCouts && <p className="info">Valeur du stock (au prix d'achat) : <strong>{fcfa(stock.valeurAchat)}</strong></p>}
       </div>
+      <SignatureBfk />
     </section>
   )
 }

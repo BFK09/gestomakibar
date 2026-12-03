@@ -4,6 +4,7 @@ import { Crown, Briefcase, UserRound } from 'lucide-react'
 import { db } from '../db/base'
 import { nouveauPinParSecours, verifierPin } from '../db/profils'
 import type { Utilisateur } from './acces'
+import SignatureBfk from '../marque/SignatureBfk'
 
 const LOGO = `${import.meta.env.BASE_URL}icone.svg`
 
@@ -96,6 +97,7 @@ export default function Connexion({ nomBoutique, onConnecte }: { nomBoutique: st
           </div>
         </div>
       )}
+      <SignatureBfk sombre />
     </div>
   )
 }

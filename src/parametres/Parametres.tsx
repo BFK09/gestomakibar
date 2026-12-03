@@ -4,6 +4,7 @@ import ListeSimple from './ListeSimple'
 import ModesPaiement from './ModesPaiement'
 import Reinitialiser from './Reinitialiser'
 import Affichage from './Affichage'
+import SignatureBfk from '../marque/SignatureBfk'
 import Profils from './Profils'
 import { db, nouvelId } from '../db/base'
 
@@ -62,6 +63,7 @@ export default function Parametres() {
         />
       )}
       {section === 'reinitialiser' && <Reinitialiser />}
+      <SignatureBfk />
     </section>
   )
 }

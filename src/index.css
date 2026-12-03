@@ -514,3 +514,19 @@ button.lien { background: none; border: none; color: var(--bleu); text-decoratio
 .liste-simple { list-style: none; padding: 0; margin: 8px 0; }
 .liste-simple li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--ligne); }
 .puces.envelopper { flex-wrap: wrap; overflow: visible; margin: 8px 0; }
+/* Signature BFK-TECH */
+.signature-bfk { margin: 32px auto 8px; padding-top: 22px; max-width: 420px; text-align: center; color: var(--doux); }
+.signature-titre { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+.signature-titre::before, .signature-titre::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--bord)); }
+.signature-titre::after { background: linear-gradient(90deg, var(--bord), transparent); }
+.signature-marque { display: inline-flex; align-items: center; gap: 12px; padding: 10px 18px 10px 10px; border-radius: 16px; background: var(--carte); border: 1px solid var(--bord); box-shadow: var(--ombre); text-align: left; }
+.signature-marque .logo-bfk { flex: none; border-radius: 12px; box-shadow: 0 4px 12px rgba(11, 20, 38, 0.25); }
+.signature-marque strong { display: block; font-size: 1.2rem; font-weight: 900; letter-spacing: 0.02em; color: var(--texte); line-height: 1.1; }
+.signature-marque strong span { color: #f08a12; }
+.signature-marque small { display: block; font-size: 0.82rem; margin-top: 2px; }
+.signature-droits { margin: 12px 0 0; font-size: 0.75rem; opacity: 0.85; }
+.signature-bfk.sombre { color: #d8c5b4; margin-top: auto; }
+.signature-bfk.sombre .signature-titre::before { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.18)); }
+.signature-bfk.sombre .signature-titre::after { background: linear-gradient(90deg, rgba(255, 255, 255, 0.18), transparent); }
+.signature-bfk.sombre .signature-marque { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.12); box-shadow: none; }
+.signature-bfk.sombre .signature-marque strong { color: #fff; }

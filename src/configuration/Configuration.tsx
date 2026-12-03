@@ -1,3 +1,4 @@
+import SignatureBfk from '../marque/SignatureBfk'
 import { useRef, useState } from 'react'
 import type { TypeEtablissement } from '../db/types'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -296,6 +297,7 @@ export default function Configuration() {
           </div>
         )
       })()}
+      <SignatureBfk />
     </main>
   )
 }
