@@ -530,3 +530,8 @@ button.lien { background: none; border: none; color: var(--bleu); text-decoratio
 .signature-bfk.sombre .signature-titre::after { background: linear-gradient(90deg, rgba(255, 255, 255, 0.18), transparent); }
 .signature-bfk.sombre .signature-marque { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.12); box-shadow: none; }
 .signature-bfk.sombre .signature-marque strong { color: #fff; }
+.evolution { display: inline; font-weight: 600; color: var(--texte-doux, #667085); }
+.evolution.hausse { color: var(--vert); }
+.evolution.baisse { color: var(--rouge); }
+.ligne-evolution { display: flex; flex-direction: column; gap: 4px; margin: 8px 0; }
+.calcul-benefice tr.total td { font-weight: 800; border-top: 2px solid var(--texte); }

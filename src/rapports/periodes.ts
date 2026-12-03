@@ -1,9 +1,10 @@
-export type Periode = 'jour' | 'semaine' | 'mois' | 'perso'
+export type Periode = 'jour' | 'semaine' | 'mois' | 'annee' | 'perso'
 
 export const NOMS_PERIODES: Record<Periode, string> = {
   jour: "Aujourd'hui",
   semaine: 'Cette semaine',
   mois: 'Ce mois',
+  annee: 'Cette année',
   perso: 'Personnalisée',
 }
 
@@ -19,6 +20,7 @@ export function bornesPeriode(p: Periode, du: string, au: string): [string, stri
   const fin = new Date(debut); fin.setDate(fin.getDate() + 1)
   if (p === 'semaine') debut.setDate(debut.getDate() - ((debut.getDay() + 6) % 7))
   if (p === 'mois') debut.setDate(1)
+  if (p === 'annee') debut.setMonth(0, 1)
   if (p === 'perso') {
     const d = new Date(du + 'T00:00:00')
     const f = new Date(au + 'T00:00:00'); f.setDate(f.getDate() + 1) // « au » est inclus
